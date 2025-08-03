@@ -1,29 +1,35 @@
 *{ margin: 0;
 padding: 0;
-box-sizing: border-box;;}
+box-sizing: content-box;
+font-size:medium;}
 body{
-    background-color: rgb(245, 100, 55);
+    background-color:bisque;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 20px;
+    
+  
 }
+
 .contenedorbody{
     height:100vh;
     display: flex;
+    background-color: rgb(161, 168, 94);
+    font-size: 100;
 }
+
 .main {
     flex:2;
-    padding: 40px;
-    overflow: auto;
-    background-color: rgb(0, 255, 170);
-    font-size: 16px;
+    padding: 20px;
+    overflow:auto;
+    font-size:medium ;
+    background-color: bisque;
 }
 
 a{
     text-decoration: none;
 }
-.menu{flex:1;
-    background-color: rgb(255, 0, 0)
-    color(srgb-linear rgb(255, 255, 255) rgb(82, 14, 14) rgb(0, 217, 255));
+.menu{flex:2;
+   background-color: aquamarine;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -32,18 +38,21 @@ a{
 .menu ul{
     list-style: none;
     text-align: center;
+    background-color: chartreuse;
+    margin: auto;
 
 }
 
 .menu li{
     margin: 20xp;
     text-decoration: none;
+    background-color: blueviolet;
 
 }
 
 .menu a{
     text-decoration: none;
-    color: aliceblue;
+    color: rgb(255, 0, 0);
     transition: color 0.3s ease;
 }
 .menu a:hover{
@@ -53,3 +62,4 @@ a{
     width: 90%;
     height: 70%;
 }
+
